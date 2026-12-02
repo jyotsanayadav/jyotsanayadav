@@ -7,20 +7,6 @@
 
 </div>
 
----
-
-## About Me
-
-Hey! I'm Jyotsana, a developer focused on Artificial Intelligence, Machine Learning and Full-Stack Development.
-
----
-
-## Beyond Technology
-
-Beyond coding, I enjoy reading, chess, calligraphy, movies and exploring new experiences.
-
----
-
 ## Connect With Me
 
 <div align="center">
