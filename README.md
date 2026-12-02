@@ -1,4 +1,6 @@
-
+<p align="center">
+  <img src="assets/banner.png.jpeg" width="100%" alt="Jyotsana Yadav - Developer"/>
+</p>
 <div align="center">
 
 # Jyotsana Yadav
