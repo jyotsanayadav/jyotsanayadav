@@ -11,15 +11,7 @@
 
 ## About Me
 
-Hey! I'm Jyotsana, a developer passionate about Artificial Intelligence, Machine Learning and Full-Stack Development.
-
-I enjoy exploring new technologies, solving problems and transforming ideas into practical applications.
-
--  Exploring Artificial Intelligence and Deep Learning
--  Building full-stack web applications
--  Working with Machine Learning and Computer Vision
--  Interested in creating technology-driven solutions
--  Always learning, experimenting and building.
+Hey! I'm Jyotsana, a developer focused on Artificial Intelligence, Machine Learning and Full-Stack Development.
 
 ---
 
